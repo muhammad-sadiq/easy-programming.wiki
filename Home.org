@@ -2,7 +2,7 @@
 **** Timelines Resources
 
 |*one*|two|three|
-|four|five|six|
+|four|five|[[https://github.com/muhammad-sadiq/easy-programming/wiki#next-link][Next]]|
 |four|five|six|
 |four|five|six|
 |four|five|six|
