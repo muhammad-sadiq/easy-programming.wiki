@@ -1,4 +1,5 @@
 <h4>Line One</h4>
-<hr>
+
+
 <h4>Line Two</h4>
 <hr height="1">
