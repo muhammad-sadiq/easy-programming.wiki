@@ -1,1 +1,1 @@
-# Welcome to the easy-programming wiki!
+## Welcome to the easy-programming wiki!
